@@ -9,14 +9,6 @@ export interface Role {
   title: string;
   text: string;
 }
-
-  name: string;string; lead: string
-  plans: Plan[];
-  planNotice: string;
-  tech: TechGroup[];
-  peers: Peer[];
-  status: StatusItem[];
-  roadmap: RoadmapPhase[];
   faq: Faq[];
   principles: Step[];
 }
