@@ -19,10 +19,6 @@ export interface StatusItem {
   status: 'available' | 'in-progress' | 'roadmap' | 'target';
   note: string;
 }
-
-export interface RoadmapPhase {
-  phase: string;
-  title: string;
   text: string;
 }
 
