@@ -10,13 +10,7 @@ export interface Role {
   text: string;
 }
 
-export interface Module {
-  icon: string;
-  title: string;
-  text: string;
-  ph
-
-export interface Plan {
+export{
   id: string;
   name: string;
   audience: string;
