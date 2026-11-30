@@ -1,2 +1,2 @@
 export default {
-  plugin
+  plug
