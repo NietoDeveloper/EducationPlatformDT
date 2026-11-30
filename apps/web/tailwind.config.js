@@ -11,6 +11,5 @@ export default {
       },
       fontFam
         sans: ['Inter', 'system-ui'pplte', 'Segoe UI', 'Roboto', 'sans-serif'],
-        mono: ['"Jospace']
-
+        mono: ['"Jospace
   plu
