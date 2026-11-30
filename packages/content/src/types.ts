@@ -10,11 +10,6 @@ export interface Role {
   text: string;
 }
 
-export{
-  id: string;
-  name: string;
-  audience: string;
-  price: string;
   note: string;
   highlight?: boolean;
 }
