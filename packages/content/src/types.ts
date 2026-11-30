@@ -18,9 +18,6 @@ export interface StatusItem {
   item: string;
   status: 'available' 
 }
-
-export interface Faq {
-  q: string;
   a: string;
 }
 
