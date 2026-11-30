@@ -8,6 +8,3 @@ export interface Role {
   icon: string;
   title: string;
   text: string;
-}
-  faq: Faq[];
-  principles: Step[];
