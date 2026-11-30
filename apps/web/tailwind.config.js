@@ -4,7 +4,6 @@ export default {
   theme: {
     extend: {
       colors
-        gold: '#FEB60D',
         surface: '#0A0A0A',
         line: '#1c1c1c',
         ok: '#00D26A',
