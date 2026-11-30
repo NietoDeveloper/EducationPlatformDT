@@ -14,8 +14,7 @@ export interface Module {
   icon: string;
   title: string;
   text: string;
-  phase: 'v1' | 'next' | 'later';
-}
+  ph
 
 export interface Plan {
   id: string;
