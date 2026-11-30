@@ -9,7 +9,7 @@ export default {
         line: '#1c1c1c',
         ok: '#00D26A',
       },
-      fontFamil
+      fontFam
         sans: ['Inter', 'system-ui'pplte', 'Segoe UI', 'Roboto', 'sans-serif'],
         mono: ['"Jospace']
 
