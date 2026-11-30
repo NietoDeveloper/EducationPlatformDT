@@ -10,15 +10,6 @@ export interface Role {
   text: string;
 }
 
-  note: string;
-  highlight?: boolean;
-}
-
-  title: string;
-  items: string[];
-}
-
-export interface Peer {
   name: string;
   kind: string; {
   version: string;
