@@ -16,10 +16,7 @@ export interface Role {
 
 export interface StatusItem {
   item: string;
-  status: 'available' | 'in-progress' | 'roadmap' | 'target';
-  note: string;
-}
-  text: string;
+  status: 'available' 
 }
 
 export interface Faq {
