@@ -10,12 +10,7 @@ export interface Role {
   text: string;
 }
 
-  name: string;
-  kind: string; {
-  version: string;
-  asOf: string;
-  brand: { name: string; tagline: string; owner: string; site: string };
-  hero: { title: string; highlight: string; lead: string; cta: string };
+  name: string;string; lead: string; cta: string };
   steps: Step[];
   roles: Role[];
   modules: Module[];
