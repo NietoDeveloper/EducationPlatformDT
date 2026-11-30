@@ -11,7 +11,7 @@ export default {
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-onospace', 'monospace'],
+        mono: ['"JetBrains Mono"', 'u-onospace', 'monospace'],
       }
     },
   },
