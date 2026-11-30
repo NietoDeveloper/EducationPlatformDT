@@ -14,14 +14,6 @@ export interface Role {
   highlight?: boolean;
 }
 
-export interface StatusItem {
-  item: string;
-  status: 'available' 
-}
-  a: string;
-}
-
-export interface TechGroup {
   title: string;
   items: string[];
 }
