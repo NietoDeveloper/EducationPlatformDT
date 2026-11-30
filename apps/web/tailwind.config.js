@@ -10,7 +10,7 @@ export default {
         ok: '#00D26A',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui',-apple-stem', 'Segoe UI', 'Roboto', 'sans-serif'],
+        sans: ['Inter', 'system-ui'pple-stem', 'Segoe UI', 'Roboto', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'u-onospace', 'monospace'],
 
     
