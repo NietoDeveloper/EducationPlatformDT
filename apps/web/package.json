@@ -10,13 +10,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@edu-dt/content": "*",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "zustand": "5.0.2"
-    "postcss": "8.4.49",
-    "tailwindcss": "3.4.16",
-    "typescript": "5.6.3",
+    "@edu-dt/content": "*"
     "vite": "5.4.11"
   }
 }
