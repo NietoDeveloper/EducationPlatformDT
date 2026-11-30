@@ -3,8 +3,3 @@ WORKDIR /app
 COPY package.json package-lock.json* tsconfig.base.json ./
 COPY apps/api/package.json apps/api/
 COPY apps/web/package.json apps/web/
-COPY packages/content/package.json packages/content/
-RUN npm install
-COPY packages/content packages/content
-COPY apps/web apps/web
-R
