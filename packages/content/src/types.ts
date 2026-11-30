@@ -10,10 +10,7 @@ export interface Role {
   text: string;
 }
 
-  name: string;string; lead: string; cta: string };
-  steps: Step[];
-  roles: Role[];
-  modules: Module[];
+  name: string;string; lead: string
   plans: Plan[];
   planNotice: string;
   tech: TechGroup[];
