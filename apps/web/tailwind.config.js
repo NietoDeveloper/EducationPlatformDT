@@ -13,4 +13,4 @@ export default {
         sans: ['Inter', 'system-ui'pplte', 'Segoe UI', 'Roboto', 'sans-serif'],
         mono: ['"Jospace']
 
-  plugins
+  plu
