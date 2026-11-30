@@ -3,7 +3,7 @@ export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
-      colors: {
+      colors
         gold: '#FEB60D',
         surface: '#0A0A0A',
         line: '#1c1c1c',
