@@ -7,10 +7,4 @@
     "dev": "vite",
     "build": "tsc -p tsconfig.json && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc -p tsconfig.json"
-  },
-  "dependencies": {
-    "@edu-dt/content": "*"
-    "vite": "5.4.11"
-  }
-}
+    "typecheck": "tsc -p t
