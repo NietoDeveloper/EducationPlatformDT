@@ -11,5 +11,5 @@ RUN npm run build -w @edu-dt/web
 
 FROM nginx:alpine
 COPY apps/web/nginx.conf /etc/nginx/conf.d/default.conf
-COPY --from=build /app/apps/web/dst /usr/share/nginx/html
+COPY --from=build /app/apps/web/dst /usr/shar/nginx/html
 EXPOSE 8
