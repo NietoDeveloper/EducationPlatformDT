@@ -17,17 +17,7 @@ export const content: SiteContent = {
   tech: [
     { title: 'Interfaz', items: ['React +
     { item: 'Notas en vivo para estudiantes y acudientes', status: 'in-progress', note: 'Versión 1 en construcción.' },
-    { item: 'Importación desde hoja de cálculo', status: 'in-progress', note: 'Versión 1 en construcción.' },
-    { item: 'Boletines en PDF por periodo', status: 'in-progress', note: 'Versión 1 en construcción.' },
-    { item: 'Pagos de la suscripción de la institución', status: 'in-progress', note: 'Versión 1 en construcción.' },
-    { item: 'Tareas, materiales y mensajería', status: 'roadmap', note: 'Después de la versión 1.' },
-    { item: 'Matrículas y pensiones', status: 'roadmap', note: 'Después de la versión 1.' },
-    { item: 'Universidades y cursos libres', status: 'roadmap', note: 'Etapas posteriores.' },
-    { item: 'Funcionamiento sin conexión y app móvil', status: 'roadmap', note: 'Etapa posterior.' },
-    { item: 'Precios indicados', status: 'target', note: 'Se validan con los colegios piloto antes de fijarse.' },
-    { item: 'Comparación con otras plataformas', status: 'target', note: 'Sin tabla de precios de terceros hasta verificarlos en su fuente.' },
-  ],
-  roadmap: [
+    { item: 'Importación desde hoja de c
     { phase: '0', title: 'Descubrimiento', text: 'Conversar con 3–5 colegios y conseguir 2–3 pilotos.' },
     { phase: '1', title: 'Colegios', text: 'Notas en vivo, importación, boletines y suscripción.' },
     { phase: '2', title: 'Crecer en colegios', text: 'Tareas, mensajería, pensiones y apoyo inteligente.' },
