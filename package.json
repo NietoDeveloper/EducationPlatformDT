@@ -14,8 +14,3 @@
     "check:public": "node scripts/check-public.mjs",
     "docker:up": "docker compose up --build"
   },
-  "devDependencies": {
-    "concurrently": "9.1.0",
-    "typescript": "5.6.3"
-  }
-}
