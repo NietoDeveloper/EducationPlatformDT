@@ -7,9 +7,4 @@ export function createApp(webOrigin?: string) {
   app.disable('x-powered-by');
   app.use(
     cor
-  app.get('/api/content', (_req, res) => {
-    res.set('Cache-Control', 'public, max-age=300');
-    res.json(content);
-  });
-
-}
+  app.get('/api/content', (_req, res
