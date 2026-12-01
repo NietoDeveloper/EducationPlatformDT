@@ -7,16 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(fileURLToPath(import.meta.url), '..', '..');
 const SKIP_DIRS = new Set(['node_modules', 'dist', '.git', 'coverage']);
 const SKIP_FILES = new Set(['package-lock.json', 'check-public.mjs']);
-const BINARY = /\.(png|jpe?g|webp|gif|ico|mp4|webm|woff2?)$/i;
-
-const RULES = [
-  [/mongodb(\+srv)?:\/\/[^\s'"]+/i, 'database connection string'],
-  [/postgres(ql)?:\/\/[^\s'"]+/i, 'database connection string'],
-  [/AKIA[0-9A-Z]{16}/, 'AWS access key id'],
-  [/-----BEGIN [A-Z ]*PRIVATE KEY-----/, 'private key'],
-  [/ENGINE_SHARED_SECRET|X-Engine-Secret|CONTRACT-NODE-ENGINE/i, 'private service contract'],
-  [/education-dt-(back|landing|manager|user)/i, 'private repository name'],
-  [/\.railway\.app|\.amazonaws\.com/i, 'private deployment host'],
+const BINARY = /\.(png|jpe?g|webp|gif|icrivate deployment host'],
   [/tenant_?id|row[- ]level security/i, 'internal architecture detail'],
   [/\b[0-9a-f]{64}\b/i, '64-char hex (looks like a secret)'],
 ];
