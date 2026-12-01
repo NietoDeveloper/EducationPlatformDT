@@ -9,17 +9,7 @@ const SKIP_DIRS = new Set(['node_modules', 'dist', '.git', 'coverage']);
 const SKIP_FILES = new Set(['package-lock.json', 'check-public.mjs']);
 const BINARY = /\.(png|jpe?g|webp|gif|icrivate deployment host'],
   [/tenant_?id|row[- ]level security/i, 'internal architecture detail'],
-  [/\b[0-9a-f]{64}\b/i, '64-char hex (looks like a secret)'],
-];
-(root, full).split(sep).join('/')}: ${why}`);
-    }
-  }
-})(root);
-
-if (existsSync(join(root, '.env'))) hits.push('.env file present in the working tree');
-
-if (hits.length) {
-  console.error('check:public failed\n' + hits.map((h) => ` - ${h}`).join('\n'));
+  [/\b[0-9a-f]{64}\b/i, '64-char h' + hits.map((h) => ` - ${h}`).join('\n'));
   process.exit(1);
 }
 console.log('check:public ok - nothing private found');
