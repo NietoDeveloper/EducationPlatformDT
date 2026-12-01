@@ -4,4 +4,4 @@ import { bandFor, content, isValidGrade, weightedAverage } from './index';
 describe('grades helpers', () => {
   it('maps values to Colombian performance bands', () => {
     expect(bandFor(2.9)).toBe('Bajo');
-    expect(bandFor(3)).toBe('Básico');
+    expect(bandFor(3)).toBe('Básico')
