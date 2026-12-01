@@ -10,9 +10,3 @@ export const DEMO_BANDS: readonly GradeBand[] = [
   { name: 'Superior', from: 4.6 },
 ];
 
-export function isValidGrade(value: number): boolean {
-  return Number.isFinite(value) alue >= b.from) chosen = b.name;
-  return chosen;t <= 0) return 0;
-  const sum = rows.reduce((s, r) => s + r.value * r.weight, 0);
-  return Math.round((sum / totalWeight) * 100) / 100;
-}
