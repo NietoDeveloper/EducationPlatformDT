@@ -12,13 +12,4 @@ export function createApp(webOrigin?: string) {
     res.json(content);
   });
 
-  app.get('/api/plans', (_req, res) => {
-    res.json({ asOf: content.asOf, notice: content.planNotice, plans: content.plans });
-  });
-
-  app.use('/api', (_req, res) => {
-    res.status(404).json({ error: { code: 'NOT_FOUND', message: 'Ruta no encontrada' } });
-  });
-
-  return app;
 }
