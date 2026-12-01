@@ -9,20 +9,7 @@ export const content: SiteContent = {
     owner: 'Software DT',
     site: 'https://www.softwaredt.com',
   },
-  hero: {
-    title: 'Las notas llegan',
-      price: '≈ $2.500–4.000 / estudiante / 
-    },
-  ],
-  tech: [
-      a: 'No. Es una vitrina abierta que explica qué hace Education DT, para quién es y con qué se construye. El código del producto es privado.',
-    },
-    {
-      q: '¿Funciona en zonas con internet inestable?',
-      a: 'Es uno de los objetivos del diseño: interfaz ligera y consumo de datos reducido. Se valida con los colegios piloto.',
-    },
-    {
-      q: '¿Qué pasa con los datos de menores de edad?',
+  hero: {e edad?',
       a: 'La protección de datos personales (Ley 1581 de 2012) es parte del diseño desde el primer día, y se hace revisión legal antes de recibir datos reales.',
     },
     {
