@@ -8,7 +8,4 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev -w @edu-dt/api\" \"npm run dev -w @edu-dt/web\"",
-    "build": "npm run build -w @edu-dt/web",
-    "typecheck": "npm run typecheck -w @edu-dt/content && npm run typecheck -w @edu-dt/api && npm run typecheck -w @edu-dt/web",
-    "test": "npm run test -w @edu-dt/content && npm run test -w @edu-dt/api",
-    "check:public": "node scripts
+    "build": "npm run build -w @edu
