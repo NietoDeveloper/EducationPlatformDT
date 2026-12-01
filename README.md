@@ -6,15 +6,6 @@
 | 4️⃣ | **Close the period** | The school generates every report card as a PDF and follows its reports |
 
 ---
-
-## 🎯 Who it is for
-
-| Segment | Needs | When |
-|---|---|---|
-| 🏫 **Schools** (primary and secondary) | Grades per period, report cards, attendance, guardian communication | **First** |
-| 🎓 **Universities** | Semesters, credits, course enrolment, certificates | Later |
-| 📚 **Open courses and individuals** | Catalogue, direct enrolment, certificates | Later |
-
 ---
 
 ## 💰 Pricing model (indicative, COP)
