@@ -6,22 +6,6 @@ export interface Step {
 export interface Role {
   id: 'rector' | 'teacher' | 'student' | 'guardian' | 'person';
   icon: string;
-  title: string;
-  text: string;
-  note: string;
-  highlight?: boolean;
-}
-
-export interface StatusItem {
-  item: string;
-  status: 'available' | 'in-progress' | 'roadmap' | 'target';
-  note: string;
-}
-
-export interface RoadmapPhase {
-  phase: string;
-  title: string;
-  text: string;
 }
 
 export interface Faq {
