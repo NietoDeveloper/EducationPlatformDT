@@ -3,20 +3,7 @@
 <!-- ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSizsheet |
 | 3️⃣ | **See it live** | Students and guardians get the grade the moment it is saved, on any phone |
-| 4️⃣ | **Close the period** | The school generates every report card as a PDF and follows its reports |
-
----
----
-
-## 💰 Pricing model (indicative, COP)
-
-A one-time setup fee plus a yearly subscription per **active student**.
-
-| Plan | For | Indicative price |
-|---|---|---|
-| 🧪 **Pilot** | First 2–3 schools | 30–60 day trial, spreadsheet import included |
-| 🏫 **Small school** | up to 300 students | ≈ COP 2,500–4,000 / student / year |
-| 🏢 **Medium school** | 300–1,000 students | ≈ COP 2,000–3,200 / student / year |
+| 4️⃣ | **Close the period** | The school generat| ≈ COP 2,000–3,200 / student / year |
 | 🌐 **Large or multi-campus** | 1,000+ students | Quote |
 
 > These are **starting figures to validate with pilot schools**, not a final price list. The setup fee is quoted per school.
