@@ -1,18 +1,6 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?
-
-## 🛠️ Technology
-
-<table>
-| Comparison with other platforms | The site lists 
-cd EducationPlatformDT
-npm install
-npm run dev
-```
-
-| Service | URL |
 |---|---|
 | 🌐 Web | <http://localhost:5174> |
 | 🔌 API | <http://localhost:4200/api/health> |
