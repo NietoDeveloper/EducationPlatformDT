@@ -11,6 +11,4 @@
     "build": "npm run build -w @edu-dt/web",
     "typecheck": "npm run typecheck -w @edu-dt/content && npm run typecheck -w @edu-dt/api && npm run typecheck -w @edu-dt/web",
     "test": "npm run test -w @edu-dt/content && npm run test -w @edu-dt/api",
-    "check:public": "node scripts/check-public.mjs",
-    "docker:up": "docker compose up --build"
-  },
+    "check:public": "node scripts
