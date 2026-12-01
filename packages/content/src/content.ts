@@ -15,14 +15,7 @@ export const content: SiteContent = {
     { id: 'teacher', icon: '👩‍🏫', title: 'Profesores', text: 'Notas, asistencia, materiales y anuncios en un solo lugar.' },
     { id: 'student', icon: '🎒', title: 'Estudiantes', text: 'Notas, horario y materiales en el celular.' },
     { id: 'guardian', icon: '👨‍👩‍👧', title: 'Acudientes', text: 'Seguimiento del proceso académico de sus hijos.' },
-    { id: 'person', icon: '🌐', title: 'Personas con cursos', text: 'Ofrecen sus cursos y llevan el seguimiento de sus estudiantes.' },
-  ],
-  modules: [
-    { icon: '🎓', title: 'Seguimiento adades', text: 'Semestres, créditos e inscripción de materias.', phase: 'later' },
-    { icon: '🌐', title: 'Cursos libres', text: 'Catálogo, matrícula directa y certificados.', phase: 'later' },
-  ],
-  planNotice:
-    'Valores indicativos en pesos colombianos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
+    { id: 'person', icon: '🌐', title: 'anos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
   plans: [
     {
       id: 'pilot',
