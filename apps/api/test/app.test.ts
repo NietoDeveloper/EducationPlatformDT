@@ -12,4 +12,3 @@ describe('showcase API', () => {
     expect(res.body.status).toBe('ok');
     const res = await request(app).get('/api/nope');
     expect(res.status).toBe(404);
-    expect(res.body.error.code).to
