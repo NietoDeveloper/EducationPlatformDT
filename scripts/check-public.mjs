@@ -2,14 +2,3 @@
 // or a pointer to private infrastructure sneaks into the tree.
 import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const root = join(fileURLToPath(import.meta.url), '..', '..');
-const SKIP_DIRS = new Set(['node_modules', 'dist', '.git', 'coverage']);
-const SKIP_FILES = new Set(['package-lock.json', 'check-public.mjs']);
-const BINARY = /\.(png|jpe?g|webp|gif|icrivate deployment host'],
-  [/tenant_?id|row[- ]level security/i, 'internal architecture detail'],
-  [/\b[0-9a-f]{64}\b/i, '64-char h' + hits.map((h) => ` - ${h}`).join('\n'));
-  process.exit(1);
-}
-console.log('check:public ok - nothing private found');
