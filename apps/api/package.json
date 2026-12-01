@@ -5,14 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
-    "start": "tsx src/server.ts",
-    "typecheck": "tsc -p tsconfig.json",
-    "test": "vitest run"
-  },
-  "dependencies": {
-    "@edu-dt/content": "*",
-    "cors": "2.8.5",
-    "express": "4.21.2",
+    "start": "tsx src/server
     "tsx": "4.19.2"
   },
   "devDependencies": {
