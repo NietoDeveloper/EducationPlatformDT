@@ -7,17 +7,7 @@
 
 <table>
   <thead>
-    <tr><th>Interface</th><th>Services</th><th>Computation</th><th>Cloud &amp; delivery</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>React + TypeScript</td><td>Node.js + TypeScript</td><td>C++</td><td>AWS</td></tr>
-    <tr><td>Next.js</td><td>MongoDB</td><td>Python</td><td>Docker</td></tr>
-    <tr><td>Tailwind CSS</td><td>PostgreSQL</td><td>PDF generation</td><td>CI/CD</td></tr>
-    <tr><td>Zustand</td><td>Wompi payments</td><td>Analytics</td><td>Vercel</td></tr>
-  </tbody>
-</table>
-
----
+    <tr><th>Interface</th><th>Services
 
 ## 🧭 Honest status
 
