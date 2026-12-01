@@ -1,28 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColota+protection;🐳+Runs+100%25+locally)](https://git.io/typing-svg)
-
-</div>
-
----
-    B -->|Students from a spreadsheet| C[Teacher sheet]
-    C -->|Grade saved| D([🎓 Student · 👪 Guardian])
-    D -->|Sees it live, on any phone| E[Close the period]
-    E --> F[📄 Report cards as PDF]
-
-    style A fill:#1a1a1a,color:#FEB60D,stroke:#FEB60D
-    style B fill:#1a1a1a,color:#DCDCDC,stroke:#333
-    style C fill:#1a1a1a,color:#FEB60D,stroke:#FEB60D
-    style D fill:#1a1a1a,color:#00D26A,stroke:#00D26A
-    style E fill:#1a1a1a,color:#DCDCDC,stroke:#333
-    style F fill:#1a1a1a,color:#00D26A,stroke:#00D26A
-```
-
-| # | Step | Description |
-|---|------|-------------|
-| 1️⃣ | **Set up** | A school in minutes: grades, groups, subjects and periods, with students imported from a spreadsheet |
-| 2️⃣ | **Grade** | From a fast teacher sheet |
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSizsheet |
 | 3️⃣ | **See it live** | Students and guardians get the grade the moment it is saved, on any phone |
 | 4️⃣ | **Close the period** | The school generates every report card as a PDF and follows its reports |
 
