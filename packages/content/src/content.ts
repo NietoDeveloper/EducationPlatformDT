@@ -20,17 +20,6 @@ export const content: SiteContent = {
       text: 'Configura grados, grupos, asignaturas y periodos, y carga a sus estudiantes desde una hoja de cálculo.',
     },
     {
-      title: 'Los profesores cargan las notas',
-      text: 'Una planilla pensada para trabajar rápido, desde su propio perfil.',
-    },
-    {
-      title: 'Estudiantes y acudientes las ven al instante',
-      text: 'Sin recargar la página y desde cualquier dispositivo.',
-    },
-    {
-      title: 'La institución mantiene el control',
-      text: 'Cierra periodos, genera boletines en PDF y consulta reportes.',
-    },
   ],
   roles: [
     { id: 'rector', icon: '🏛️', title: 'Rectores y coordinadores', text: 'Avance de notas y asistencia, cierre de periodos y boletines.' },
