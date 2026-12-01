@@ -2,9 +2,4 @@ import cors from 'cors';
 import express from 'express';
 import { content } from '@edu-dt/content';
 
-export function createApp(webOrigin?: string) {
-  const app = express();
-  app.disable('x-powered-by');
-  app.use(
-    cor
-  app.get('/api/content', (_req, res
+export function createApp(w
