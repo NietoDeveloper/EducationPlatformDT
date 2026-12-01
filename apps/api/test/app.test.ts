@@ -3,4 +3,4 @@ import { describe, expect, it } from 'vitest';
 import { content } from '@edu-dt/content';
 import { createApp } from '../src/app';
 
-const app = createApp();
+const app = createApp()
