@@ -6,19 +6,7 @@
 ## 🛠️ Technology
 
 <table>
-| Comparison with other platforms | The site lists them by name only. No third-party prices until they are verified at the source |
-
----
-
-## 🚀 Run it locally
-
-```bash
-node >= 20
-npm  >= 10
-```
-
-```bash
-git clone https://github.com/NietoDeveloper/EducationPlatformDT.git
+| Comparison with other platforms | The site lists 
 cd EducationPlatformDT
 npm install
 npm run dev
