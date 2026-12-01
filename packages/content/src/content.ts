@@ -11,18 +11,7 @@ export const content: SiteContent = {
   },
   hero: {
     title: 'Las notas llegan',
-    highlight: 'al instante.',
-    lead:
-      'Una sola plataforma para que colegios, universidades y cursos libres operen y den seguimiento a sus estudiantes. Simple de usar, rápida en el celular y confiable con los datos de las familias.',
-    cta: 'Quiero ser colegio piloto',
-    {
-      title: 'La institución se registra',
-      text: 'Configura grados, grupos, asignaturas y periodos, y carga a sus estudiantes desde una hoja de cálculo.',
-    },
-    {
-  ],
-  roles: [
-    { id: 'rector', icon: '🏛️', title: 'Rectores y coordinadores', text: 'Avance de notas y asistencia, cierre de periodos y boletines.' },
+    highlight: 'al instante.',ordinadores', text: 'Avance de notas y asistencia, cierre de periodos y boletines.' },
     { id: 'teacher', icon: '👩‍🏫', title: 'Profesores', text: 'Notas, asistencia, materiales y anuncios en un solo lugar.' },
     { id: 'student', icon: '🎒', title: 'Estudiantes', text: 'Notas, horario y materiales en el celular.' },
     { id: 'guardian', icon: '👨‍👩‍👧', title: 'Acudientes', text: 'Seguimiento del proceso académico de sus hijos.' },
