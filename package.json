@@ -7,5 +7,4 @@
   "workspaces": ["apps/*", "packages/*"],
   "engines": { "node": ">=20" },
   "scripts": {
-    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev -w @edu-dt/api\" \"npm run dev -w @edu-dt/web\"",
-    "build": "npm run build -w @edu
+    "dev": "concurre
