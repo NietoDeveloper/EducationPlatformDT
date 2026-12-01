@@ -15,19 +15,7 @@ export const content: SiteContent = {
     },
   ],
   tech: [
-    { title: 'Interfaz', items: ['React + TypeScript', 'Next.js', 'Tailwind CSS', 'Zustand'] },
-    { title: 'Servicios', items: ['Node.js + TypeScript', 'MongoDB', 'PostgreSQL', 'Wompi (pagos)'] },
-    { title: 'Cálculo', items: ['C++', 'Python', 'Generación de PDF', 'Analítica'] },
-    { title: 'Nube y entrega', items: ['AWS', 'Docker', 'CI/CD', 'Vercel'] },
-  ],
-  peers: [
-    { name: 'Q10', kind: 'Gestión académica con aula virtual' },
-    { name: 'Phidias', kind: 'Gestión escolar y boletines digitales' },
-    { name: 'MasterAcademic', kind: 'Gestión académica configurable' },
-    { name: 'SEDUCA', kind: 'Suite de gestión escolar' },
-    { name: 'Moodle · Canvas · Google Classroom', kind: 'Aulas virtuales (LMS)' },
-  ],
-  status: [
+    { title: 'Interfaz', items: ['React +
     { item: 'Notas en vivo para estudiantes y acudientes', status: 'in-progress', note: 'Versión 1 en construcción.' },
     { item: 'Importación desde hoja de cálculo', status: 'in-progress', note: 'Versión 1 en construcción.' },
     { item: 'Boletines en PDF por periodo', status: 'in-progress', note: 'Versión 1 en construcción.' },
