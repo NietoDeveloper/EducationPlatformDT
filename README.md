@@ -1,17 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColor=DCDCDC" width="100%"/>
-
-<!-- BADGES ROW -->
-<p align="center">
-  <img alt="TypeScript" src="https://img.shi
-
----
-
-<!-- ANIMATED TYPING -->
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=FEB60D&center=true&vCenter=true&multiline=false&repeat=true&width=760&lines=⚡+Live+grades+on+any+phone;🏫+Set+up+a+school+in+minutes;📄+Report+cards+as+PDF+in+one+click;🔒+Built+for+child-data+protection;🐳+Runs+100%25+locally)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColota+protection;🐳+Runs+100%25+locally)](https://git.io/typing-svg)
 
 </div>
 
