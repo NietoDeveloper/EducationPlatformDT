@@ -5,25 +5,7 @@
 | 🌐 Web | <http://localhost:5174> |
 | 🔌 API | <http://localhost:4200/api/health> |
 
-> If the API is not running, the site falls back to the bundled content and says so in the hero.
-
-**With Docker** (web on `8081`, API on `4200`):
-
-```bash
-npm run docker:up
-```
-
-### 🎮 Try the live-grade demo
-
-The **"Pruébalo tú mismo"** section simulates the teacher and student views in your browser. It uses no server and no real data. It only illustrates the idea.
-
----
-
-## 📁 Monorepo layout
-
-```
-EducationPlatformDT/
-├── 📁 apps/
+> If the API is not running, the site falls back to 
 │   ├── web/                 # Vite + React + TS + Tailwind showcase site (Spanish)
 │   └── api/                 # Express + TS API that serves the content (local)
 ├── 📁 packages/
