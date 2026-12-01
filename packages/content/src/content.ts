@@ -18,15 +18,6 @@ export const content: SiteContent = {
     { id: 'person', icon: '🌐', title: 'anos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
   plans: [
     {
-      id: 'pilot',
-      name: 'Piloto',
-      audience: 'Primeros 2–3 colegios',
-      price: 'Prueba de 30–60 días',
-      note: 'Importación desde hoja de cálculo incluida.',
-    },
-    {
-      id: 'small',
-      name: 'Colegio pequeño',
       audience: 'Hasta 300 estudiantes',
       price: '≈ $2.500–4.000 / estudiante / año',
       note: 'Más una tarifa única de configuración inicial.',
