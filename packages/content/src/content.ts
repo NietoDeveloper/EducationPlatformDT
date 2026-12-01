@@ -11,14 +11,6 @@ export const content: SiteContent = {
   },
   hero: {
     title: 'Las notas llegan',
-    highlight: 'al instante.',ordinadores', text: 'Avance de notas y asistencia, cierre de periodos y boletines.' },
-    { id: 'teacher', icon: '👩‍🏫', title: 'Profesores', text: 'Notas, asistencia, materiales y anuncios en un solo lugar.' },
-    { id: 'student', icon: '🎒', title: 'Estudiantes', text: 'Notas, horario y materiales en el celular.' },
-    { id: 'guardian', icon: '👨‍👩‍👧', title: 'Acudientes', text: 'Seguimiento del proceso académico de sus hijos.' },
-    { id: 'person', icon: '🌐', title: 'anos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
-  plans: [
-    {
-      audience: 'Hasta 300 estudiantes',
       price: '≈ $2.500–4.000 / estudiante / año',
       note: 'Más una tarifa única de configuración inicial.',
       highlight: true,
