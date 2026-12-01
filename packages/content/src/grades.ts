@@ -11,12 +11,7 @@ export const DEMO_BANDS: readonly GradeBand[] = [
 ];
 
 export function isValidGrade(value: number): boolean {
-  return Number.isFinite(value) && value >= DEMO_SCALE.min && value <= DEMO_SCALE.max;
-}
-
-export function bandFor(value: number): GradeBand['name'] {
-  let chosen: GradeBand['name'] = DEMO_BANDS[0]!.name;
-  for (const b of DEMO_BANDS) if (value >= b.from) chosen = b.name;
+  return Number.isFinite(value) alue >= b.from) chosen = b.name;
   return chosen;t <= 0) return 0;
   const sum = rows.reduce((s, r) => s + r.value * r.weight, 0);
   return Math.round((sum / totalWeight) * 100) / 100;
