@@ -11,19 +11,7 @@ const BINARY = /\.(png|jpe?g|webp|gif|icrivate deployment host'],
   [/tenant_?id|row[- ]level security/i, 'internal architecture detail'],
   [/\b[0-9a-f]{64}\b/i, '64-char hex (looks like a secret)'],
 ];
-
-const hits = [];
-(function walk(dir) {
-  for (const name of readdirSync(dir)) {
-    const full = join(dir, name);
-    if (statSync(full).isDirectory()) {
-      if (!SKIP_DIRS.has(name)) walk(full);
-      continue;
-    }
-    if (SKIP_FILES.has(name) || BINARY.test(name)) continue;
-    const text = readFileSync(full, 'utf8');
-    for (const [re, why] of RULES) {
-      if (re.test(text)) hits.push(`${relative(root, full).split(sep).join('/')}: ${why}`);
+(root, full).split(sep).join('/')}: ${why}`);
     }
   }
 })(root);
