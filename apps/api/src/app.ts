@@ -6,16 +6,7 @@ export function createApp(webOrigin?: string) {
   const app = express();
   app.disable('x-powered-by');
   app.use(
-    cors({
-      origin: webOrigin ? [webOrigin] : true,
-      methods: ['GET'],
-    }),
-  );
-
-  app.get('/api/health', (_req, res) => {
-    res.json({ status: 'ok', service: 'education-dt-showcase-api', version: content.version });
-  });
-
+    cor
   app.get('/api/content', (_req, res) => {
     res.set('Cache-Control', 'public, max-age=300');
     res.json(content);
