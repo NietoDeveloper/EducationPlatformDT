@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColor=DCDCDC" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20PLATFORM%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColor=DCDCDC" width="100%"/>
 
 <!-- BADGES ROW -->
 <p align="center">
@@ -31,7 +31,7 @@
 
 ## 📌 Overview
 
-**Education DT** is the education platform where grades reach students and families instantly. This repository is its **open commercial & technical showcase**: a small website that explains what the product does, who it is for, how it is priced, what it is built with and where it stands today.
+**Education Platform DT** is the education platform where grades reach students and families instantly. This repository is its **open commercial & technical showcase**: a small website that explains what the product does, who it is for, how it is priced, what it is built with and where it stands today.
 
 > **It is not the product.** The product code is closed source and lives elsewhere. Here you can read, run and copy everything, because it is all commercial information.
 
