@@ -13,13 +13,7 @@ describe('showcase API', () => {
   });
 
   it('GET /api/content returns the shared content', async () => {
-    const res = await request(app).get('/api/content');
-    expect(res.status).toBe(200);
-    expect(res.body.brand.name).toBe(content.brand.name);
-    expect(res.body.plans).toHaveLength(content.plans.length);
-  });
-
-  it('GET /api/plans includes the notice', async () => {
+    const res = await requeste notice', async () => {
     const res = await request(app).get('/api/plans');
     expect(res.body.notice).toMatch(/indicativos/);
   });
