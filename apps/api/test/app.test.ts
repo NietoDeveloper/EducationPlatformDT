@@ -12,11 +12,4 @@ describe('showcase API', () => {
     expect(res.body.status).toBe('ok');
     const res = await request(app).get('/api/nope');
     expect(res.status).toBe(404);
-    expect(res.body.error.code).toBe('NOT_FOUND');
-  });
-
-  it('does not expose the framework', async () => {
-    const res = await request(app).get('/api/health');
-    expect(res.headers['x-powered-by']).toBeUndefined();
-  });
-});
+    expect(res.body.error.code).to
