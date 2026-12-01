@@ -6,16 +6,6 @@
 </div>
 
 ---
-
-_Design principles: **simple · fast · reliable** — light enough for rural and low-bandwidth schools, with child-data protection in mind from day one._
-
----
-
-## 🔄 What the product does
-
-```mermaid
-flowchart LR
-    A([🏫 School]) -->|Groups · subjects · periods| B[Set up in minutes]
     B -->|Students from a spreadsheet| C[Teacher sheet]
     C -->|Grade saved| D([🎓 Student · 👪 Guardian])
     D -->|Sees it live, on any phone| E[Close the period]
