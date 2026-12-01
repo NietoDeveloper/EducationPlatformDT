@@ -12,13 +12,7 @@ describe('showcase API', () => {
     expect(res.body.status).toBe('ok');
   });
 
-  it('GET /api/content returns the shared content', async () => {
-    const res = await requeste notice', async () => {
-    const res = await request(app).get('/api/plans');
-    expect(res.body.notice).toMatch(/indicativos/);
-  });
-
-  it('unknown /api route → 404 JSON', async () => {
+  it('GET /api/content returns the shared conte
     const res = await request(app).get('/api/nope');
     expect(res.status).toBe(404);
     expect(res.body.error.code).toBe('NOT_FOUND');
