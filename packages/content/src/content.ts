@@ -7,8 +7,3 @@ export const content: SiteContent = {
     name: 'Education DT',
     tagline: 'Simple. Rápida. Confiable.',
     owner: 'Software DT',
-    site: 'https://www.softwaredt.com',
-  }, grupoene el control',s colombianos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
-  plans: [,
-      note: 'Importación desde hoja de cálculo incluida.',
-    },
