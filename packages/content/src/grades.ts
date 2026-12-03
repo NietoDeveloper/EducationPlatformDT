@@ -1,1 +1,1 @@
-import type { GradeBand 
+import type { GradeBan
