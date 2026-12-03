@@ -8,13 +8,7 @@ export const content: SiteContent = {
     tagline: 'Simple. Rápida. Confiable.',
     owner: 'Software DT',
     site: 'https://www.softwaredt.com',
-  },
-  hero: {
-    title: 'Las notas llegan',
-    highlight: 'al instante.',
-    { title: 'Simple', text: 'Pocos 
-      title: 'La institución se registra',
-      text: 'Configura grados, grupoene el control',
+  }, grupoene el control',
       text: 'Cierra periodos, genera boletines en PDF y consulta reportes.',
     },
   ],
