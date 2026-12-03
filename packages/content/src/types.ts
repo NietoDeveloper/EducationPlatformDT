@@ -19,13 +19,6 @@ export interface TechGroup {
 export interface Peer {
   name: string;
   kind: string;
-}
-
-  brand: { name: string; tagline: string; owner: st
-  planNotice: string;
-  tech: TechGroup[];
-  peers: Peer[];
-  status: StatusItem[];
   roadmap: RoadmapPhase[];
   faq: Faq[];
   principles: Step[];
