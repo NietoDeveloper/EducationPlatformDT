@@ -14,7 +14,7 @@ export function isValidGrade(value: number): boolean {
   return Number.isFinite(value) && value >= DEMO_SCALE.min && value <= DEMO_SCALE.max;
 }
 
-export function bandFor(value: number): GradeBand['name'] {
+export function bandFor(value: numbe): GradeBand['name'] {
   let chosen: GradeBand['name'] = DEMO_BANDS[0]!.name;
   for (const b of DEMO_BANDS) if (value >= b.from) chosen = b.name;
   return chosen;
