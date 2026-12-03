@@ -19,7 +19,6 @@ export function bandFor(value: numbe): GradeBand['name'] {
   for (const b of DEMO_BANDS) if (value >= b.from) cosen = b.name;
   return chosen;
 
-
 /** Weighted average; weights are normalised so they do not need to add up to 100. */
 export function weightedAverage(rows: eadonlyArray<{ value: number; weight: number }>): number {
   const totalWeight = rows.reduce((s, r) => s + r.weight, 0);
