@@ -11,13 +11,6 @@ export interface Role {
 }
 
 export interface Plan {
-  id: string;
-  name: string;
-  audience: string;
-  price: string;
-  note: string;
-  highlight?: boolean;
-}
 
 export interface StatusItem {
   item: string;
