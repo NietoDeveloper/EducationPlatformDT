@@ -12,9 +12,3 @@ export const content: SiteContent = {
   plans: [,
       note: 'Importación desde hoja de cálculo incluida.',
     },
-    {figuración inicial.',
-    },
-      q: '¿Esto es el producto?',d del colegio?',
-      a: 'No. Education DT se
-  ],
-};
