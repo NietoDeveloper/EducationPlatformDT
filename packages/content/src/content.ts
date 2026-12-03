@@ -8,18 +8,7 @@ export const content: SiteContent = {
     tagline: 'Simple. Rápida. Confiable.',
     owner: 'Software DT',
     site: 'https://www.softwaredt.com',
-  }, grupoene el control',
-      text: 'Cierra periodos, genera boletines en PDF y consulta reportes.',
-    },
-  ],
-  roles: [
-    { id: 'rector', icon: '🏛️', titext: 'Suscripción de la institución y, más adelante, matrículas y pensiones.', phase: 'next' },
-    { icon: '🤖', title: 'Apoyo inteligente', text: 'Alertas tempranas para acompañar a quien lo necesita.', phase: 'next' },
-    { icon: '🎓', title: 'Universidades', text: 'Semestres, créditos e inscripción de materias.', phase: 'later' },
-    { icon: '🌐', title: 'Cursos libres', text: 'Catálogo, matrícula directa y certificados.', phase: 'later' },
-  ],
-  planNotice:
-    'Valores indicativos en pesos colombianos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
+  }, grupoene el control',s colombianos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
   plans: [
     {
       id: 'pilot',
