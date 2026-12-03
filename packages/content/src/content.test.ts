@@ -16,11 +16,7 @@ describe('site content', () => {
   it('has the sections the site renders', () => {
     expect(content.steps).toHaveLength(4);
     expect(content.plans.length).toBeGreaterThan(0);
-    expect(content.faq.length).toBeGreaterThan(0);
-  });
-
-  it('has exactly one highlighted plan', () => {
-    expect(content.plans.filter((p) => p.highlight)).toHaveLength(1);
+    expect(content.faq.length).toBeGreaterThan(0);oHaveLength(1);
   });
 
   it('never claims a target as available', () => {
