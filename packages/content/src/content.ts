@@ -13,7 +13,7 @@ export const content: SiteContent = {
     title: 'Las notas llegan',
     highlight: 'al instante.',
     lead:
-      'Una sola plataforma para que colegios, universidades y cursos libres operen y den seguimiento a sus estudiantes. Simple de usar, rápida en el celular y confiable con los datos de las familias.',
+      'Una sola pltaforma para que colegios, universidades y cursos libres operen y den seguimiento a sus estudiantes. Simple de usar, rápida en el celular y confiable con los datos de las familias.',
     cta: 'Quiero ser colegio piloto',
   },
   principles: [
