@@ -10,5 +10,4 @@ export const DEMO_BANDS: readonly GradeBand[] = [
   { name: 'Superior', from: 4.6 },
 ];
 
-export function isValidGrade(value: number):DEMO_SCALE.min && value <= DEMO_SCALE.max;
-
+export function isValidGrade(value: nu
