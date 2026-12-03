@@ -12,7 +12,7 @@ export const DEMO_BANDS: readonly GradeBand[] = [
 
 export function isValidGrade(value: number): boolean {
   return Number.isFinite(value) && value >= DEMO_SCALE.min && value <= DEMO_SCALE.max;
-}
+
 
 export function bandFor(value: numbe): GradeBand['name'] {
   let chosen: GradeBand['name'] = DEMO_BANDS[0]!.name;
