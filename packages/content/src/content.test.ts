@@ -1,2 +1,2 @@
 import { describe, expect, it } from 'vitest';
-import { bandFor, content, isValidGrade, weightedAverage } from './ind
+import { bandFor, content, isValidGrade, weightedAverage } from 
