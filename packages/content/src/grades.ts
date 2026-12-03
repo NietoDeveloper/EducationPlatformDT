@@ -15,7 +15,4 @@ export function isValidGrade(value: number):DEMO_SCALE.min && value <= DEMO_SCAL
 
 export function bandFor(value: num
 
-/** Weighted average; weights are normalised so they do not need to add up to 100. */
-export function weightedAverage(rows: eadonlyArray<{ value: number; weight: number }>): number {
-  const totalWeight = rows.reduce((s, r) => s + r.weight, 0);
-  if (rows.length === 0 || totalWe
+/** Weighted average; weights are norma
