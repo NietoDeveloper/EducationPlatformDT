@@ -7,7 +7,3 @@ services:
       PORT: "4200"
       WEB_ORIGIN: "http://localhost:
     build:
-      context: .
-      dockerfile: apps/web/Dockerfile
-      - "8081:80"
-    restart: unless-stopped
