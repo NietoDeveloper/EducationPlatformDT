@@ -12,11 +12,6 @@ export const content: SiteContent = {
   hero: {
     title: 'Las notas llegan',
     highlight: 'al instante.',
-    lead:
-      'Una sola pltaforma para que colegios, universidades y cursos libres operen y den seguimiento a sus estudiantes. Simple de usar, rápida en el celular y confiable con los datos de las familias.',
-    cta: 'Quiero ser colegio piloto',
-  },
-  principles
     { title: 'Simple', text: 'Pocos clics. Lo que necesitas está a la vista.' },
     { title: 'Rápida', text: 'Fluida en el celular y con conexiones modestas, también en zonas rurales.' },
     { title: 'Confiable', text: 'Los datos de los estudiantes se tratan con respeto y cuidado.' },
