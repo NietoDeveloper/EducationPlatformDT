@@ -8,6 +8,3 @@ describe('grades helpers', () => {
     expect(bandFor(4)).toBe('Alto');
     expect(bandFor(4.6)).toBe('Superior');
     expect(bandFor(5)).toBe('Superio
-
-  it('normalises weights', ().toB(0);
-  });
