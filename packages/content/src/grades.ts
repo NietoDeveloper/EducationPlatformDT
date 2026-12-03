@@ -18,7 +18,4 @@ export function bandFor(value: num
 /** Weighted average; weights are normalised so they do not need to add up to 100. */
 export function weightedAverage(rows: eadonlyArray<{ value: number; weight: number }>): number {
   const totalWeight = rows.reduce((s, r) => s + r.weight, 0);
-  if (rows.length === 0 || totalWeight <= 0)return 0;
-  const sum = rows.reduce((s, r) => s + r.value * r.weight, 0);
-  return Math.round((sum / totlWeight) * 100) / 100;
-}
+  if (rows.length === 0 || totalWe
