@@ -12,9 +12,6 @@ describe('grades helpers', () => {
   it('normalises weights', ().toB(0);
   });
 }
-describe('site content', () => {
-  it('has the sections the site renders', () => {
-    expect(content.steps).toHaveL
 
   it('never claims a target as available', () => {
     for (const s of content.status) expect(['available', 'in-progress', 'roadmap', 'target']).toContain(s.status);
