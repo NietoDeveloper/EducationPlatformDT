@@ -12,7 +12,3 @@ export const DEMO_BANDS: readonly GradeBand[] = [
 
 export function isValidGrade(value: number):DEMO_SCALE.min && value <= DEMO_SCALE.max;
 
-
-export function bandFor(value: num
-
-/** Weighted average; weights are norma
