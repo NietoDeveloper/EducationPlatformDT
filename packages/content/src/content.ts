@@ -12,21 +12,11 @@ export const content: SiteContent = {
   plans: [,
       note: 'Importación desde hoja de cálculo incluida.',
     },
-    {
-      id: 'medium',
-      name: 'Colegio mediano',
-      audience: '300 a 1.000 estudiantes',
-      price: '≈ $2.000–3.200 / estudiante / año',
-      note: 'Más una tarifa única de configuración inicial.',
+    {figuración inicial.',
     },
     {
   ],
   tech: [
-    { title: 'Interfaz', items: ['React + TypeScript', 'Next.js', 'Tailwind CSS', 'Zustand'] },
-    { title: 'Servicios', items: ['Node.js + TypeScript', 'MongoDB', 'PostgreSQL', 'Wompi (pagos)'] },
-    { title: 'Cálculo', items: ['C++', 'Python', 'Generación de PDF', 'Analítica'] },
-    { title: 'Nube y entrega', items: ['AWS', 'Docker', 'CI/CD', 'Vercel'] },
-  ],
   peers: [
     { name: 'Q10', kind: 'Gestión académica con aula virtual' },
     { name: 'Phidias', kind: 'Gestión escolar y boletines digitales' },
