@@ -14,6 +14,4 @@ describe('grades helpers', () => {
 }
 
   it('never claims a target as available', () => {
-    for (const s of content.status) expect(['available', 'in-progress', 'roadmap', 'target']).toContain(s.status);
-  });
-});
+    for (const s of content.
