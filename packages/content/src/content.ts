@@ -4,6 +4,3 @@ export const content: SiteContent = {
   version: '1.0.0',
   asOf: '2026-11',
   brand: {
-    name: 'Education DT',
-    tagline: 'Simple. Rápida. Confiable.',
-    owner: 'Software DT',
