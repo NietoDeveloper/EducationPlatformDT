@@ -13,10 +13,7 @@ export const DEMO_BANDS: readonly GradeBand[] = [
 export function isValidGrade(value: number):DEMO_SCALE.min && value <= DEMO_SCALE.max;
 
 
-export function bandFor(value: numbe): GradeBand['name'] {
-  let chosen: GradeBand['name'] = DEMO_BANDS[0]!.name;
-  for (const b of DEMO_BANDS) if (value >= b.from) cosen = b.name;
-  return chosen;
+export function bandFor(value: num
 
 /** Weighted average; weights are normalised so they do not need to add up to 100. */
 export function weightedAverage(rows: eadonlyArray<{ value: number; weight: number }>): number {
