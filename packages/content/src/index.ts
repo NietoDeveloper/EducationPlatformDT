@@ -1,2 +1,2 @@
 export * from './types';
-export * fr
+export * f
