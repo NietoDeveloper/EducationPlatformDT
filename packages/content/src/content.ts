@@ -14,13 +14,7 @@ export const content: SiteContent = {
     },
     {figuración inicial.',
     },
-      q: '¿Esto es el producto?',
-      a: 'No. Es una vitrina abierta que explica qué hace Education DT, para quién es y con qué se construye. El código del producto es privado.',
-    },
-    {
-      q: '¿Funciona en zonas con internet inestable?',
-      a: 'Es uno de los objetivos del di
-      q: '¿Reemplaza la contabilidad del colegio?',
+      q: '¿Esto es el producto?',d del colegio?',
       a: 'No. Education DT se enfoca en lo académico y en los pagos de la plataforma. Si una institución necesita un ERP, Software DT ofrece módulos independientes.',
     },
     {
