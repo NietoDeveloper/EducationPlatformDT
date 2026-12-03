@@ -14,16 +14,7 @@ export const content: SiteContent = {
     },
     {figuración inicial.',
     },
-    {
-  ],ogle Classroom', kind: 'Aulas virtuales (LMS)' },
-  ],
-  status: [
-    { item: 'Notas en vivo para estudiant y app móvil', status: 'roadmap', note: 'Etapa posterior.' },
-    { item: 'Precios indicados', status: 'target', note: 'Se validan con los colegios piloto antes de fijarse.' },
-    { item: 'Comparación con otras plataformas', status: 'target', note: 'Sin tabla de precios de terceros hasta verificarlos en su fuente.' },
-  ],
-  roadmap: [
-    { phase: '0', title: 'Descubrimiento', text: 'Conversar con 3–5 colegios y conseguir 2–3 pilotos.' },
+    {Conversar con 3–5 colegios y conseguir 2–3 pilotos.' },
     { phase: '1', title: 'Colegios', text: 'Notas en vivo, importación, boletines y suscripción.' },
     { phase: '2', title: 'Crecer en colegios', text: 'Tareas, mensajería, pensiones y apoyo inteligente.' },
     { phase: '3', title: 'Universidades', text: 'Semestres, créditos e inscripción de materias.' },
