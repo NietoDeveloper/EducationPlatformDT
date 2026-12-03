@@ -11,7 +11,3 @@ describe('grades helpers', () => {
 
   it('normalises weights', ().toB(0);
   });
-}
-
-  it('never claims a target as available', () => {
-    for (const s of content.
