@@ -23,7 +23,7 @@ export function bandFor(value: number): GradeBand['name'] {
 /** Weighted average; weights are normalised so they do not need to add up to 100. */
 export function weightedAverage(rows: ReadonlyArray<{ value: number; weight: number }>): number {
   const totalWeight = rows.reduce((s, r) => s + r.weight, 0);
-  if (rows.length === 0 || totalWeight <= 0) return 0;
+  if (rows.length === 0 || totalWeight <= 0)return 0;
   const sum = rows.reduce((s, r) => s + r.value * r.weight, 0);
   return Math.round((sum / totalWeight) * 100) / 100;
 }
