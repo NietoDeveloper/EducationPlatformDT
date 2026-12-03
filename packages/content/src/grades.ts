@@ -16,7 +16,7 @@ export function isValidGrade(value: number): boolean {
 
 export function bandFor(value: numbe): GradeBand['name'] {
   let chosen: GradeBand['name'] = DEMO_BANDS[0]!.name;
-  for (const b of DEMO_BANDS) if (value >= b.from) chosen = b.name;
+  for (const b of DEMO_BANDS) if (value >= b.from) cosen = b.name;
   return chosen;
 
 
