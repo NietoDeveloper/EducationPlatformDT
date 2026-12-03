@@ -13,15 +13,7 @@ export const content: SiteContent = {
     },
   ],
   roles: [
-    { id: 'rector', icon: '🏛️', title: 'Rectores y coordinadores', text: 'Avance de notas y asistencia, cierre de periodos y boletines.' },
-    { id: 'teacher', icon: '👩‍🏫', title: 'Profesores', text: 'Notas, asistencia, materiales y anuncios en un solo lugar.' },
-    { id: 'student', icon: '🎒', title: 'Estudiantes', text: 'Notas, horario y materiales en el celular.' },
-    { id: 'guardian', icon: '👨‍👩‍👧', title: 'Acudientes', text: 'Seguimiento del proceso académico de sus hijos.' },
-    { id: 'person', icon: '🌐', title: 'Personas con cursos', text: 'Ofrecen sus cursos y llevan el seguimiento de sus estudiantes.' },
-  ],
-  modules: [
-    { icon: '🎓', title: 'Seguimienicación', text: 'Anuncios y mensajería entre profesores y acudientes.', phase: 'next' },
-    { icon: '💳', title: 'Pagos', text: 'Suscripción de la institución y, más adelante, matrículas y pensiones.', phase: 'next' },
+    { id: 'rector', icon: '🏛️', titext: 'Suscripción de la institución y, más adelante, matrículas y pensiones.', phase: 'next' },
     { icon: '🤖', title: 'Apoyo inteligente', text: 'Alertas tempranas para acompañar a quien lo necesita.', phase: 'next' },
     { icon: '🎓', title: 'Universidades', text: 'Semestres, créditos e inscripción de materias.', phase: 'later' },
     { icon: '🌐', title: 'Cursos libres', text: 'Catálogo, matrícula directa y certificados.', phase: 'later' },
