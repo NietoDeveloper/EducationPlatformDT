@@ -8,7 +8,7 @@ services:
       WEB_ORIGIN: "http://localhost:8081"
     ports:
       - "4200:4200"
-    restart: unless-st
+    restart
   web:
     build:
       context: .
