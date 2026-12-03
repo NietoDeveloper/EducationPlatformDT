@@ -20,12 +20,6 @@ export const content: SiteContent = {
       note: 'Más una tarifa única de configuración inicial.',
     },
     {
-      id: 'large',
-      name: 'Grande o multisede',
-      audience: 'Más de 1.000 estudiantes',
-      price: 'Cotización',
-      note: 'Con descuento por volumen.',
-    },
   ],
   tech: [
     { title: 'Interfaz', items: ['React + TypeScript', 'Next.js', 'Tailwind CSS', 'Zustand'] },
