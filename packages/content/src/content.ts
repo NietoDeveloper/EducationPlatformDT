@@ -15,14 +15,7 @@ export const content: SiteContent = {
     {figuración inicial.',
     },
     {
-  ],
-  tech: [
-  peers: [
-    { name: 'Q10', kind: 'Gestión académica con aula virtual' },
-    { name: 'Phidias', kind: 'Gestión escolar y boletines digitales' },
-    { name: 'MasterAcademic', kind: 'Gestión académica configurable' },
-    { name: 'SEDUCA', kind: 'Suite de gestión escolar' },
-    { name: 'Moodle · Canvas · Google Classroom', kind: 'Aulas virtuales (LMS)' },
+  ],ogle Classroom', kind: 'Aulas virtuales (LMS)' },
   ],
   status: [
     { item: 'Notas en vivo para estudiantes y acudientes', status: 'in-progress', note: 'Versión 1 en construcción.' },
