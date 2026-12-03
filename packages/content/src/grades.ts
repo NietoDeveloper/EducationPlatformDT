@@ -5,6 +5,3 @@ export const DEMO_SCALE = { min: 1, max: 5, passing: 3 } as const;
 
 export const DEMO_BANDS: readonly GradeBand[] = [
   { name: 'Bajo', from: 1 },
-  { name: 'Básico', from: 3 },
-  { name: 'Alto', from: 4 },
-  { name: 'Superior', from: 4.6 }
