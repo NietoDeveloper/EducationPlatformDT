@@ -15,11 +15,6 @@ export const content: SiteContent = {
     {figuración inicial.',
     },
       q: '¿Esto es el producto?',d del colegio?',
-      a: 'No. Education DT se enfoca en lo académico y en los pagos de la plataforma. Si una institución necesita un ERP, Software DT ofrece módulos independientes.',
-    },
-    {
-      q: '¿Cómo me vuelvo colegio piloto?',
-      a: 'Escribe desde softwaredt.com. Buscamos 2–3 colegios para construir la primera versión junto a ellos.',
-    },
+      a: 'No. Education DT se
   ],
 };
