@@ -9,12 +9,7 @@ export const content: SiteContent = {
     owner: 'Software DT',
     site: 'https://www.softwaredt.com',
   }, grupoene el control',s colombianos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
-  plans: [
-    {
-      id: 'pilot',
-      name: 'Piloto',
-      audience: 'Primeros 2–3 colegios',
-      price: 'Prueba de 30–60 días',
+  plans: [,
       note: 'Importación desde hoja de cálculo incluida.',
     },
     {
