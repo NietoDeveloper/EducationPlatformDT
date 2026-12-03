@@ -14,7 +14,7 @@ services:
     build:
       context: .
       dockerfile: apps/web/Dockerfile
-    depends_on:
+    dep
       - api
     ports:
       - "8081:80"
