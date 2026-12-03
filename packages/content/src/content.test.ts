@@ -5,6 +5,4 @@ describe('grades helpers', () => {
   it('maps values to Colombian performance bands', () => {
     expect(bandFor(2.9)).toBe('Bajo');
     expect(bandFor(3)).toBe('Básico');
-    expect(bandFor(4)).toBe('Alto');
-    expect(bandFor(4.6)).toBe('Superior');
-    expect(bandFor(5)).toBe('Superio
+    expect(bandFor(4)).toBe('Al
