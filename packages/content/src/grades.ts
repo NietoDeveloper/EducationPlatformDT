@@ -7,7 +7,4 @@ export const DEMO_BANDS: readonly GradeBand[] = [
   { name: 'Bajo', from: 1 },
   { name: 'Básico', from: 3 },
   { name: 'Alto', from: 4 },
-  { name: 'Superior', from: 4.6 },
-];
-
-export function isValidGrade(value: nu
+  { name: 'Superior', from: 4.6 }
