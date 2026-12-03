@@ -21,14 +21,6 @@ export interface Peer {
   kind: string;
 }
 
-export interface GradeBand {
-  name: 'Bajo' | 'Básico' | 'Alto' | 'Superior';
-  from: number;
-}
-
-export interface SiteContent {
-  version: string;
-  asOf: string;
   brand: { name: string; tagline: string; owner: string; site: string };
   hero: { title: string; highlight: string; lead: string; cta: string };
   steps: Step[];
