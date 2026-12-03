@@ -23,8 +23,7 @@ describe('grades helpers', () => {
     expect(weightedAverage([{ value: 5, weight: 1 }, { value: 3, weight: 1 }])).toBe(4);
     expect(weightedAverage([).toB(0);
   });
-});
-
+}
 describe('site content', () => {
   it('has the sections the site renders', () => {
     expect(content.steps).toHaveLength(4);
