@@ -21,12 +21,7 @@ export interface Peer {
   kind: string;
 }
 
-  brand: { name: string; tagline: string; owner: string; site: string };
-  hero: { title: string; highlight: string; lead: string; cta: string };
-  steps: Step[];
-  roles: Role[];
-  modules: Module[];
-  plans: Plan[];
+  brand: { name: string; tagline: string; owner: st
   planNotice: string;
   tech: TechGroup[];
   peers: Peer[];
