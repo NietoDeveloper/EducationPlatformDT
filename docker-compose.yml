@@ -13,7 +13,5 @@ services:
     build:
       context: .
       dockerfile: apps/web/Dockerfile
-    de
-    ports:
       - "8081:80"
     restart: unless-stopped
