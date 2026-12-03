@@ -19,13 +19,7 @@ export const content: SiteContent = {
     },
     {
       q: '¿Funciona en zonas con internet inestable?',
-      a: 'Es uno de los objetivos del diseño: interfaz ligera y consumo de datos reducido. Se valida con los colegios piloto.',
-    },
-    {
-      q: '¿Qué pasa con los datos de menores de edad?',
-      a: 'La protección de datos personales (Ley 1581 de 2012) es parte del diseño desde el primer día, y se hace revisión legal antes de recibir datos reales.',
-    },
-    {
+      a: 'Es uno de los objetivos del di
       q: '¿Reemplaza la contabilidad del colegio?',
       a: 'No. Education DT se enfoca en lo académico y en los pagos de la plataforma. Si una institución necesita un ERP, Software DT ofrece módulos independientes.',
     },
