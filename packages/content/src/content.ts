@@ -14,13 +14,7 @@ export const content: SiteContent = {
     highlight: 'al instante.',
     { title: 'Simple', text: 'Pocos 
       title: 'La institución se registra',
-      text: 'Configura grados, grupos, asignaturas y periodos, y carga a sus estudiantes desde una hoja de cálculo.',
-    },
-      title: 'Estudiantes y acudientes las ven al instante',
-      text: 'Sin recargar la página y desde cualquier dispositivo.',
-    },
-    {
-      title: 'La institución mantiene el control',
+      text: 'Configura grados, grupoene el control',
       text: 'Cierra periodos, genera boletines en PDF y consulta reportes.',
     },
   ],
