@@ -1,1 +1,1 @@
-import type { GradeBand } from './typ
+import type { GradeBand } from './ty
