@@ -12,12 +12,7 @@ export const content: SiteContent = {
   hero: {
     title: 'Las notas llegan',
     highlight: 'al instante.',
-    { title: 'Simple', text: 'Pocos clics. Lo que necesitas está a la vista.' },
-    { title: 'Rápida', text: 'Fluida en el celular y con conexiones modestas, también en zonas rurales.' },
-    { title: 'Confiable', text: 'Los datos de los estudiantes se tratan con respeto y cuidado.' },
-  ],
-  steps: [
-    {
+    { title: 'Simple', text: 'Pocos 
       title: 'La institución se registra',
       text: 'Configura grados, grupos, asignaturas y periodos, y carga a sus estudiantes desde una hoja de cálculo.',
     },
