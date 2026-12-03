@@ -14,10 +14,7 @@ describe('grades helpers', () => {
 }
 describe('site content', () => {
   it('has the sections the site renders', () => {
-    expect(content.steps).toHaveLength(4);
-    expect(content.plans.length).toBeGreaterThan(0);
-    expect(content.faq.length).toBeGreaterThan(0);oHaveLength(1);
-  });
+    expect(content.steps).toHaveL
 
   it('never claims a target as available', () => {
     for (const s of content.status) expect(['available', 'in-progress', 'roadmap', 'target']).toContain(s.status);
