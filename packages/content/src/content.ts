@@ -14,14 +14,6 @@ export const content: SiteContent = {
     },
     {figuración inicial.',
     },
-    {Conversar con 3–5 colegios y conseguir 2–3 pilotos.' },
-    { phase: '1', title: 'Colegios', text: 'Notas en vivo, importación, boletines y suscripción.' },
-    { phase: '2', title: 'Crecer en colegios', text: 'Tareas, mensajería, pensiones y apoyo inteligente.' },
-    { phase: '3', title: 'Universidades', text: 'Semestres, créditos e inscripción de materias.' },
-    { phase: '4', title: 'Cursos libres', text: 'Catálogo, matrícula directa y certificados.' },
-  ],
-  faq: [
-    {
       q: '¿Esto es el producto?',
       a: 'No. Es una vitrina abierta que explica qué hace Education DT, para quién es y con qué se construye. El código del producto es privado.',
     },
