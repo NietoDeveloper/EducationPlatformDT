@@ -1,1 +1,1 @@
-import type { Grad
+import type { Gra
