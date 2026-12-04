@@ -10,8 +10,6 @@
 A one-time setup fee plus a yearly subscription per **active student**.
 
 ## 🛠️ Technology
-
-<table>
   <thead>s
   <tbody>
     <tr><td>React + TypeScript</td><td>Node.js + TypeScript</td><td>C++</td><td>AWS</td></tr>
