@@ -7,11 +7,7 @@
 
 ```
 ├── 📁 packages/
-│   └── content/             #velopment |
-| `npm run build` | Production build |
-| `npm run typecheck` | TypeScript strict check |
-| `npm test` | Unit and API tests |
-| `npm run check:public` | Fai looks like a secret or a pointer to private infrastructure sneaks into the tree. See [SECURITY.md](SECURITY.md).
+│   └── content/             #veloaks into the tree. See [SECURITY.md](SECURITY.md).
 
 | Token | Value | Usage |
 |-------|-------|-------|
