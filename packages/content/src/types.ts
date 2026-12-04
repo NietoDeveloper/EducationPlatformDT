@@ -16,13 +16,6 @@ export interface Faq {
   a: string;
 }
 
-export interface TechGroup {
-  title: string;
-  items: string[];
-}
-
-export interface Peer {
-  name: string;
   kind: string;
 }
 
