@@ -6,10 +6,7 @@
     A([🏫 School]) -->|Groups · subjects · periods| B[Set up in minutes]
     B -->|Students from a spreadsheet| C[Teacher sheet]
     C -->|Grade saved| D([🎓 Student · 👪 Guardian])
-    D -->|Sees it live, on any phone| E[Close the period]
-    E --> F[📄 Report cards as P
-| # | Step | Description |
-|---|------|-------------|
+    D -->|Sees it live, on any phone| E[Close
 | 1️⃣ | **Set up** | A school in minutes: grades, groups, subjects and periods, with students imported from a spreadsheet |
 | 2️⃣ | **Grade** | From a fast teachers reports |
 
