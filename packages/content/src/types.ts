@@ -2,15 +2,6 @@ export interface Step {
   title: string;
   text: string;
 }
-
-export interface Role {
-
-export interface StatusItem {
-  item: string;
-  title: string;
-  text: string;
-}
-
 export interface Faq {
   q: string;
   a: string;
