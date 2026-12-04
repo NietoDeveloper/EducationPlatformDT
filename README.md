@@ -14,7 +14,7 @@ A one-time setup fee plus a yearly subscription per **active student**.
   <tbody>
     <tr><td>React + TypeScript</td><td>Node.js + TypeScript</td><td>C++</td><td>AWS</td></tr>
     <tr><td>Next.js</td><td>MongoDB</td><td>Python</td><td>Docker</td></tr>
-    <tr><td>Tailwind CSS</td><td>stgreSQL</td><td>PDF generation</td><td>CI/CD</></tr>
+    <tr><td>Tailwind CSS</td><td>stgreSQL</td><td>PDF generation</td><td>CI/CD</><tr>
     <tr><td>Zustand</td><td>Wompipayments</td><td>Analytics</td><td>Vercel</td></tr>
   </tbody>
 </table>
