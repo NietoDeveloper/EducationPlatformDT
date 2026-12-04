@@ -1,2 +1,2 @@
 export interface Step {
-  title: string;
+  title: st
