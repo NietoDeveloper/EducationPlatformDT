@@ -5,14 +5,7 @@
 
 <!-- BADGES ROW -->
 <p align="center">
-  <img alt="TypeScript" src="https://s.io/badge/License-MIT-00D26A?style=for-the-badge"/>
-</p>
-
----
-
-<!-- ANIMATED TYPING -->
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=FEB60D&center=true&vCenter=true&multiline=false&repeat=true&width=760&lines=⚡+Live+grades+on+any+phone;🏫+Set+up+a+school+in+minutes;📄+Report+cards+as+PDF+in+one+click;🔒+Built+for+child-data+protection;🐳+Runs+100%25+locally)](https://git.io/typing-svg)
+  <img alt="TypeScript" src="https:/2&duration=3000&pause=1000&color=FEB60D&center=true&vCenter=true&multiline=false&repeat=true&width=760&lines=⚡+Live+grades+on+any+phone;🏫+Set+up+a+school+in+minutes;📄+Report+cards+as+PDF+in+one+click;🔒+Built+for+child-data+protection;🐳+Runs+100%25+locally)](https://git.io/typing-svg)
 
 </div>
 
