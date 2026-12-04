@@ -10,9 +10,3 @@
 │   └── content/             #veloaks into the tree. See [SECURITY.md](SECURITY.md).
 
 | Token | Value | Usage |
-|-------|-------|-------|
-| `gold` | `#FEB60D` | Accents, main buttons, highlights |softwaredt.com) · Software DT**
-
-_© 2026 Software DT._
-
-</div>
