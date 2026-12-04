@@ -9,10 +9,7 @@
 | 🌐 Web | <http://localhost:5174> 
 
 **With Docker** (web on `8081`, API
-
-### 🎮 Try the live-grade demo
-
-The **"Pruébalo tú mismo"** section simulates the teacher and student views in your browser. It uses no server and no real data. It only illustrates the idea.
+lustrates the idea.
 
 ---
 
