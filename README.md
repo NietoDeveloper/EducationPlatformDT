@@ -14,7 +14,7 @@ A one-time setup fee plus a yearly subscription per **active student**.
   <tbody
     <tr><td>React + TypeScript</td><td>Node.js + TypeScript</td><td>C++</td><t>AWS</td></tr>
     <tr><td>Next.js</td><td>Mo>stgreSQL</td><td>PDF generation</td><td>CI/CD</><tr>
-    <tr><td>Zustand</td><td>Wompipayments</td><td>Analytics</td><td>Vercel</td></tr>
+    <tr><td>Zustand</td><td>Wompipayments</tr>
   </tbody>
 </table>
 
