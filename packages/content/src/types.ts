@@ -2,4 +2,4 @@ export interface Step {
   title: string;
   text: string;
 }
-export interface Faq
+export int
