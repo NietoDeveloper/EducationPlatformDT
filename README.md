@@ -11,9 +11,7 @@
 | # | Step | Description |
 |---|------|-------------|
 | 1️⃣ | **Set up** | A school in minutes: grades, groups, subjects and periods, with students imported from a spreadsheet |
-| 2️⃣ | **Grade** | From a fast teacher sheet |
-| 3️⃣ | **See it live** | Students and guardians get the grade the moment it is saved, on any phone |
-| 4️⃣ | **Close the period** | The school generates every report card as a PDF and follows its reports |
+| 2️⃣ | **Grade** | From a fast teachers reports |
 
 ---
 
