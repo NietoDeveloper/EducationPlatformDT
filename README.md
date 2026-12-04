@@ -16,11 +16,7 @@ npm run dev
 |---|---|
 | 🌐 Web | <http://localhost:5174> 
 
-**With Docker** (web on `8081`, API on `4200`):
-
-```bash
-npm run docker:up
-```
+**With Docker** (web on `8081`, API
 
 ### 🎮 Try the live-grade demo
 
