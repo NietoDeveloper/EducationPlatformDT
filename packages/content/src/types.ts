@@ -15,11 +15,6 @@ export interface Module {
   title: string;
   text: string;
   phase: 'v1' | 'next' | 'later';
-}
-
-export interface Plan {
-  id: string;
-  name: string;
   audience: string;
 
   highlight?: boolean;
