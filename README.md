@@ -3,14 +3,6 @@
 <!-- ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20PLATFORM%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColor=DCDCDC" width="100%"/>
 
-<!-- BADGES ROW -->
-<p align="center">
-  <img alt="TypeScript" src="https:/2&duration=3000&pause=1000&color=FEB60D&center=true&vCenter=true&multiline=false&repeat=true&width=760&lines=⚡+Live+grades+on+any+phone;🏫+Set+up+a+school+in+minutes;📄+Report+cards+as+PDF+in+one+click;🔒+Built+for+child-data+protection;🐳+Runs+100%25+locally)](https://git.io/typing-svg)
-
-</div>
-
----
-
 ## 📌 Overview
 
 **Education Platform DT** is the education platform where grades reach students and families instantly. This repository is its **open commercial & technical showcase**: a small website that explains what the product does, who it is for, how it is priced, what it is built with and where it stands today.
