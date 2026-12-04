@@ -21,8 +21,7 @@ export interface Plan {
   id: string;
   name: string;
   audience: string;
-  price: string;
-  note: string;
+
   highlight?: boolean;
 }
 
