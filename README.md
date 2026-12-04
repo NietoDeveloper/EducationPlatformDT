@@ -9,11 +9,7 @@
 
 A one-time setup fee plus a yearly subscription per **active student**.
 
-| Plan | For | Indicative price |
-|---|---|---|
-| 🧪 **Pilot** | First 2–3 schools | 30–60 day trial, spreadsheet import included |
-| 🏫 **Small school** | up to 300 students | ≈ COP 2,500–4,000 / student / year |
-| 🏢 **Medium school** | 300–1,000 students | ≈ COP 2,000–3,200 / student / year |
+| Plan | For | Indicative price |0 students | ≈ COP 2,000–3,200 / student / year |
 | 🌐 **Large or multi-campus** | 1,000+ students | Quote |
 
 > These are **starting figures to validate with pilot schools**, not a final price list. The setup fee is quoted per school.
