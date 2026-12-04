@@ -6,7 +6,3 @@
   "license": "MIT",
   "workspaces": ["apps/*", "packages/*"],
   "engines": { "node": ">=20" },
-  "scripts": {
-  "devDependencies": {
-    "concurrently": "9.1.0",
-    "typescript": "5.6.3"
