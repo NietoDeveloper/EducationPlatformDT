@@ -10,9 +10,7 @@
 A one-time setup fee plus a yearly subscription per **active student**.
 
 | Plan | For | Indicative price |0 students | ≈ COP 2,000–3,200 / student / year |
-| 🌐 **Large or multi-campus** | 1,000+ students | Quote |
-
-> These are **starting figures to validate with pilot schools**, not a final price list. The setup fee is quoted per school.
+| 🌐 **Large or multi-campus** | 1,000+ s
 
 ---
 
