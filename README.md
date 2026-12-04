@@ -11,11 +11,7 @@
 
 | Token | Value | Usage |
 |-------|-------|-------|
-| `gold` | `#FEB60D` | Accents, main buttons, highlights |
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=fadeIn" width="100%"/>
-
-**Built by [Manuel Nieto](https://github.com/NietoDeveloper) · [softwaredt.com](https://softwaredt.com) · Software DT**
+| `gold` | `#FEB60D` | Accents, main buttons, highlights |softwaredt.com) · Software DT**
 
 _© 2026 Software DT._
 
