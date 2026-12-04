@@ -13,12 +13,6 @@
 | `npm test` | Unit and API tests |
 | `npm run check:public` | Fai looks like a secret or a pointer to private infrastructure sneaks into the tree. See [SECURITY.md](SECURITY.md).
 
----
-
-## 🎨 Design system
-
-> Dark-first · Gold-accented precision · Readable on small screens
-
 | Token | Value | Usage |
 |-------|-------|-------|
 | `gold` | `#FEB60D` | Accents, main buttons, highlights |
