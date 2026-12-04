@@ -7,16 +7,7 @@
 
 ```
 ├── 📁 packages/
-│   └── content/             # Typed content and grade helpers shared by both
-├── 📁 scripts/              # check-public guard
-├── docker-compose.yml
-├── SECURITY.md
-└── LICENSE
-```
-
-| Script | What it does |
-|---|---|
-| `npm run dev` | Web + API in development |
+│   └── content/             #velopment |
 | `npm run build` | Production build |
 | `npm run typecheck` | TypeScript strict check |
 | `npm test` | Unit and API tests |
