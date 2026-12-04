@@ -22,12 +22,6 @@ export interface Module {
 
 export interface StatusItem {
   item: string;
-  status: 'available' | 'in-progress' | 'roadmap' | 'target';
-  note: string;
-}
-
-export interface RoadmapPhase {
-  phase: string;
   title: string;
   text: string;
 }
