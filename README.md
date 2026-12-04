@@ -12,10 +12,7 @@
 ---
 
 ## 🎯 Who it is for
-
-| Segment | Needs | When |
-|---|---|---|
-| 🏫 **Schools** (primary and secondary) | Grades per period, report cards, attendance, guardian communication | **First** |
+nce, guardian communication | **First** |
 | 🎓 **Universities** | Semesters, credits, course enrolment, certificates | Later |
 | 📚 **Open courses and individuals** | Catalogue, direct enrolment, certificates | Later |
 
