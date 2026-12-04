@@ -5,10 +5,6 @@
 
 ## 📌 Overview
 
-**Education Platform DT** is the education platform where grades reach students and families instantly. This repository is its **open commercial & technical showcase**: a small website that explains what the product does, who it is for, how it is priced, what it is built with and where it stands today.
-
-> **It is not the product.** The product code is closed source and lives elsewhere. Here you can read, run and copy everything, because it is all commercial information.
-
 _Design principles: **simple · fast · reliable** — light enough for rural and low-bandwidth schools, with child-data protection in mind from day one._
 
 ---
