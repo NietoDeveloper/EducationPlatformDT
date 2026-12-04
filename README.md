@@ -3,16 +3,6 @@
 <!-- ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20PLATFORM%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColor=DCDCDC" width="100%"/>
 
-## 📌 Overview
-
-_Design principles: **simple · fast · reliable** — light enough for rural and low-bandwidth schools, with child-data protection in mind from day one._
-
----
-
-## 🔄 What the product does
-
-```mermaid
-flowchart LR
     A([🏫 School]) -->|Groups · subjects · periods| B[Set up in minutes]
     B -->|Students from a spreadsheet| C[Teacher sheet]
     C -->|Grade saved| D([🎓 Student · 👪 Guardian])
