@@ -7,6 +7,4 @@
 
 ```
 ├── 📁 packages/
-│   └── content/             #veloaks into the tree. See [SECURITY.md](SECURITY.md).
-
-| Token | Value | Usage |
+│   └── content/             #veloa
