@@ -7,8 +7,7 @@
     B -->|Students from a spreadsheet| C[Teacher sheet]
     C -->|Grade saved| D([🎓 Student · 👪 Guardian])
     D -->|Sees it live, on any phone| E[Close
-| 1️⃣ | **Set up** | A school in minutes: grades, groups, subjects and periods, with students imported from a spreadsheet |
-| 2️⃣ | **Grade** | From a fast teachers reports |
+| 1️⃣ | **Set up** | A school in minutes: grades, groups, subjects and periods, with hers reports |
 
 ---
 
