@@ -2,8 +2,7 @@
 
 <!-- ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=EDUCATION%20PLATFORM%20DT&fontSize=64&fontColor=FEB60D&animation=fadeIn&fontAlignY=38&desc=Grades%20that%20reach%20students%20and%20families%20instantly&descAlignY=58&descSize=18&descColor=DCDCDC" width="100%"/>
-
-    A([🏫 School]) -->|Groups · subjects · periods| B[Set up in minutes]
+ up in minutes]
     B -->|Students from a spreadsheet| C[Teacher sheet]
     C -->|Grade saved| D([🎓 Student · 👪 Guardian])
     D -->|Sees it live, on any phone| E[Close
@@ -12,8 +11,6 @@
 ---
 
 ## 🎯 Who it is for
-nce, guardian communication | **First** |
-| 🎓 **Universities** | Semesters, credits, course enrolment, certificates | Later |
 | 📚 **Open courses and individuals** | Catalogue, direct enrolment, certificates | Later |
 
 ---
