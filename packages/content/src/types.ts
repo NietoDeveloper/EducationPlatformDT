@@ -1,2 +1,1 @@
-export interface Step {
-  tit
+export interface Step 
