@@ -14,10 +14,7 @@ npm run dev
 
 | Service | URL |
 |---|---|
-| 🌐 Web | <http://localhost:5174> |
-| 🔌 API | <http://localhost:4200/api/health> |
-
-> If the API is not running, the site falls back to the bundled content and says so in the hero.
+| 🌐 Web | <http://localhost:5174> 
 
 **With Docker** (web on `8081`, API on `4200`):
 
