@@ -12,11 +12,6 @@ export interface Role {
 
 export interface Module {
   icon: string;
-  title: string;
-  text: string;
-  phase: 'v1' | 'next' | 'later';
-  audience: string;
-
   highlight?: boolean;
 }
 
