@@ -14,8 +14,3 @@ export interface GradeBand {
   name: 'Bajo' | 'Básico' | 'Alto' | 'Superior';
   from: number;
 }
-
-export interface SiteContent {
-  plans: Plan[];
-  planNotice: string;
-  tech: TechGroup[];
