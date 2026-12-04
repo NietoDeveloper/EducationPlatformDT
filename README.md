@@ -10,14 +10,6 @@
     <tr><td>Zustand</td><td>Wompipayments</tr>
   </tbody>
 </table>
-
-## 🚀 Run it locally
-
-```bash
-node >= 20
-npm  >= 10
-```
-
 ```bash
 git clone https://github.com/NietoDeveloper/EducationPlatformDT.git
 cd EducationPlatformDT
