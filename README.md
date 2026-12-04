@@ -13,11 +13,7 @@
 
 ---
 
-## 🧭 Honest status
-
-| Item | Status |
-|---|---|
-| Live grades, spreadsheet import, PDF report cards, platform subscription | 🟡 **Version 1 in progress** |
+## 🧭 Honest status, platform subscription | 🟡 **Version 1 in progress** |
 | Assignments, materials, messaging, tuition payments | 🔜 Roadmap |
 | Universities and open courses | 🔜 Roadmap |
 | Offline mode and mobile app | 🔜 Roadmap |
