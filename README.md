@@ -5,8 +5,7 @@
 
 <!-- BADGES ROW -->
 <p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img alt="React" src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6?styogo=react&logoColor=black"/>
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
   <img alt="Zustand" src="https://img.shields.io/badge/Zustand-State-FEB60D?style=for-the-badge&logo=npm&logoColor=black"/>
   <img alt="Node" src="https://img.shields.io/badge/Node.js-22-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
