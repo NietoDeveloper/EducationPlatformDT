@@ -9,11 +9,6 @@
   <thead>s
     <tr><td>Zustand</td><td>Wompipayments</tr>
   </tbody>
-</table>
-```bash
-git clone https://github.com/NietoDeveloper/EducationPlatformDT.git
-cd EducationPlatformDT
-npm install
 npm run dev
 ```
 
