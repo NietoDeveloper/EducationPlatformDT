@@ -4,4 +4,4 @@ export interface Step {
 }
 export interface Faq {
   q: string;
-  a: string;
+  a: stri
