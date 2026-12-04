@@ -11,11 +11,6 @@
   </tbody>
 </table>
 
-| Assignments, materials, messaging, tuition payments | 🔜 Roadmap |
-| Universities and open courses | 🔜 Roadmts them by name only. No third-party prices until they are verified at the source |
-
----
-
 ## 🚀 Run it locally
 
 ```bash
