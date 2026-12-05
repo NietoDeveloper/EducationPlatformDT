@@ -3,18 +3,6 @@ export interface Step {
   text: string;
 }
 
-export interface Role {
-
-export interface StatusItem {
-  item: string;
-  status: 'available' | 'in-progress' | 'roadmap' | 'target';
-  note: string;
-}
-
-export interface RoadmapPhase {
-  phase: string;
-  title: string;
-  text: string;
 }
 
 export interface Faq {
