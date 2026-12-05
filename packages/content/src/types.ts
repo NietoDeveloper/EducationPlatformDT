@@ -38,7 +38,3 @@ export interface SiteContent {
   tech: TechGroup[];
   peers: Peer[];
   status: StatusItem[];
-  roadmap: RoadmapPhase[];
-  faq: Faq[];
-  principles: Step[];
-}
