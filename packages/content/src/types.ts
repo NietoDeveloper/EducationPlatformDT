@@ -15,5 +15,4 @@ export interface TechGroup {
   items: string[];
 }
 
-export interfa
-  n
+export in
