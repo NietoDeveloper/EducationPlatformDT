@@ -10,15 +10,6 @@ export const content: SiteContent = {
     site: 'https://www.softwaredt.com',
   },
     {
-      title: 'La institución mantiene el control',
-      text: 'Cierra periodos, genera boletines en PDF y consución y, más adelante, matrículas y pensiones.', phase: 'next' },
-    { icon: '🤖', title: 'Apoyo inteligente', text: 'Alertas tempranas para acompañar a quien lo necesita.', phase: 'next' },
-    { icon: '🎓', title: 'Universidades', text: 'Sem
-      note: 'Importación desde hoja de cálculo incluida.',
-    },
-    {
-      id: 'small',
-      name: 'Colegio pequeño',
       audience: 'Hasta 300 estudiantes',
       price: '≈ $2.500–4.000 / estudiante / año',
       note: 'Más una tarifa única de configuración inicial.',
