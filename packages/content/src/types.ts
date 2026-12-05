@@ -4,11 +4,6 @@ export interface Step {
 }
 
 export interface Role {
-  id: 'rector' | 'teacher' | 'student' | 'guardian' | 'person';
-  icon: string;
-  title: string;
-  text: string;
-}
 
 export interface StatusItem {
   item: string;
