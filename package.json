@@ -2,7 +2,6 @@
   "name": "education-dt-showcase",
   "private": true,
   "version": "1.0.0",
-  "description": "Open commercial showcase of Education DT by Software DT. Not the product.",
-  "license": "MIT",
+  "description": "Open commercial showcase of Education DT by Softwar
   "workspaces": ["apps/*", "packages/*"],
   "eng
