@@ -15,6 +15,6 @@ export interface TechGroup {
   items: string[];
 }
 
-export interface Peer {
+export interfa
   name: string;
   k
