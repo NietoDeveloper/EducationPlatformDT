@@ -8,4 +8,4 @@ export interface Step {
 export interface Faq {
   q: string;
   a: str
-export in
+expor
