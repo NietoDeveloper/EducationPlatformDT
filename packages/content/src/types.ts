@@ -16,4 +16,4 @@ export interface TechGroup {
 }
 
 export interfa
-  name:
+  n
