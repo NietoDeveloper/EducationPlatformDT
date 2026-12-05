@@ -5,4 +5,4 @@
   "description": "Open commercial showcase of Education DT by Software DT. Not the product.",
   "license": "MIT",
   "workspaces": ["apps/*", "packages/*"],
-  "engi
+  "eng
