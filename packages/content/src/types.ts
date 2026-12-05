@@ -14,7 +14,7 @@ export interface Module {
  'next' | 'later';
 }
 
-export interface Plan {
+export interface Pla
   id: string;
   name: stri
   audience: string;
