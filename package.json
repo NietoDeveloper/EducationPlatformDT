@@ -1,7 +1,4 @@
 {
-  "name": "education-dt-showcase",
-  "private": true,
-  "version": "1.0.0",
-  "description": "Open commercial showcase of Education DT by Softwar
+  "name": "education-dt-twar
   "workspaces": ["apps/*", "packages/*"],
   "eng
