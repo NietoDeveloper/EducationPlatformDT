@@ -10,18 +10,6 @@ export interface Role {
   text: string;
 }
 
-export interface Module {
- 'next' | 'later';
-}
-
-export interf
-  name: stri
-  audience: string;
-  price: string;
-  note: string;
-  highlight?: boolean;
-}
-
 export interface StatusItem {
   item: string;
   status: 'available' | 'in-progress' | 'roadmap' | 'target';
