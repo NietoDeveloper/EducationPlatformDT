@@ -11,15 +11,12 @@ export interface Role {
 }
 
 export interface Module {
-  icon: string;
-  title: string;
-  text: string;
-  phase: 'v1' | 'next' | 'later';
+ 'next' | 'later';
 }
 
 export interface Plan {
   id: string;
-  name: string;
+  name: stri
   audience: string;
   price: string;
   note: string;
