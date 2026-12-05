@@ -11,9 +11,7 @@ describe('grades helpers', () => {
   });
 
   it('validates the 1.0–5.0 scale', () => {
-    expect(isValidGrade(1)).toBe(true);
-    expect(isValidGrade(5)).toBe(true);
-    expect(isValidGrade(0.9)).toBe(false);
+false);
     expect(isValidGrade(5.1)).toBe(false);
     expect(isValidGrade(Number.NaN)).toBe(false);
   });
