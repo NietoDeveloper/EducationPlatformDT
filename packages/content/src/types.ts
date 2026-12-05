@@ -3,7 +3,3 @@ export interface Step {
   text: string;
 }
 
-}
-
-export interface Faq {
-  q: string
