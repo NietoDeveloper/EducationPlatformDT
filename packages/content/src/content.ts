@@ -9,24 +9,6 @@ export const content: SiteContent = {
     owner: 'Software DT',
     site: 'https://www.softwaredt.com',
   },
-    {
-      audience: 'Hasta 300 estudiantes',
-      price: '≈ $2.500–4.000 / estudiante / año',
-      note: 'Más una tarifa única de configuración ini
-      id: 'large',
-      name: 'Grande o multisede',
-      audience: 'Más de 1.000 estudiantes',
-      price: 'Cotización',
-      note: 'Con descuento por volumen.',
-    },
-  ],
-  tech: [
-    { title: 'Interfaz', items: ['React + TypeScript', 'Next.js', 'Tailwind CSS', 'Zustand'] },
-    { title: 'Servicios', items: ['Node.js + TypeScript', 'MongoDB', 'PostgreSQL', 'Wompi (pagos)'] },
-    { title: 'Cálculo', items: ['C++', 'Python', 'Generación de PDF', 'Analítica'] },
-    { title: 'Nube y entrega', items: ['AWS', 'Docker', 'CI/CD', 'Vercel'] },
-  ],
-  peers: [
     { name: 'Q10', kind: 'Gestión académica con aula virtual' },
     { name: 'Phidias', kind: 'Gestión escolar y boletines digitales' },
     { name: 'MasterAcademic', kind: 'Gestión académica configurable' },
