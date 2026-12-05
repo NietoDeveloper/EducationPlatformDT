@@ -1,1 +1,1 @@
-import { describe, expect, it } from 
+import { describe, expect, it } fr
