@@ -11,5 +11,4 @@ export interface Faq {
 }
 
 export interface TechGroup {
-  title: string;
-  
+  title: 
