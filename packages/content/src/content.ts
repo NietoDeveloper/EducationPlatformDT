@@ -9,20 +9,6 @@ export const content: SiteContent = {
     owner: 'Software DT',
     site: 'https://www.softwaredt.com',
   },
-  hero: {
-    title: 'Las notas llegan',
-    highlight: 'al instante.',
-    lead:
-      'Una sola plataforma para que colegios, universidades y cursos libres operen y den seguimiento a sus estudiantes. Simple de usar, rápida en el celular y confiable con los datos de las familias.',
-    cta: 'Quiero ser colegio piloto',
-  },
-      title: 'Los profesores cargan las notas',
-      text: 'Una planilla pensada para trabajar rápido, desde su propio perfil.',
-    },
-    {
-      title: 'Estudiantes y acudientes las ven al instante',
-      text: 'Sin recargar la página y desde cualquier dispositivo.',
-    },
     {
       title: 'La institución mantiene el control',
       text: 'Cierra periodos, genera boletines en PDF y consulta reportes.',
