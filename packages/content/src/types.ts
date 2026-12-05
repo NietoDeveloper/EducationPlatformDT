@@ -15,4 +15,4 @@ export interface TechGroup {
   items: string[];
 }
 
-export in
+exp
