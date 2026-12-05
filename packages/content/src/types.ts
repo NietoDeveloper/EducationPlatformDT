@@ -14,8 +14,7 @@ export interface Module {
  'next' | 'later';
 }
 
-export interface Pla
-  id: string;
+export interf
   name: stri
   audience: string;
   price: string;
