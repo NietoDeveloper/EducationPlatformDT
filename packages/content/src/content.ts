@@ -13,17 +13,7 @@ export const content: SiteContent = {
       title: 'La institución mantiene el control',
       text: 'Cierra periodos, genera boletines en PDF y consución y, más adelante, matrículas y pensiones.', phase: 'next' },
     { icon: '🤖', title: 'Apoyo inteligente', text: 'Alertas tempranas para acompañar a quien lo necesita.', phase: 'next' },
-    { icon: '🎓', title: 'Universidades', text: 'Semestres, créditos e inscripción de materias.', phase: 'later' },
-    { icon: '🌐', title: 'Cursos libres', text: 'Catálogo, matrícula directa y certificados.', phase: 'later' },
-  ],
-  planNotice:
-    'Valores indicativos en pesos colombianos (COP), a validar con los colegios piloto. Los precios definitivos se publican en softwaredt.com.',
-  plans: [
-    {
-      id: 'pilot',
-      name: 'Piloto',
-      audience: 'Primeros 2–3 colegios',
-      price: 'Prueba de 30–60 días',
+    { icon: '🎓', title: 'Universidades', text: 'Sem
       note: 'Importación desde hoja de cálculo incluida.',
     },
     {
