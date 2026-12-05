@@ -10,4 +10,4 @@ export interface Faq {
   a: string;
 }
 
-export interface TechGro
+export interfac
