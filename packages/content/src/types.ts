@@ -16,5 +16,4 @@ export interface TechGroup {
 }
 
 export interfa
-  name: string;
-  k
+  name: stri
