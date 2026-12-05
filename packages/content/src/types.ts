@@ -7,7 +7,5 @@ export interface Step {
 
 export interface Faq {
   q: string;
-  a: string;
-}
-
+  a: str
 export int
