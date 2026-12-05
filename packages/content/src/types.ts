@@ -28,6 +28,4 @@ export interface GradeBand {
 export interface SiteContent {
   version: string;
   asOf: string;
-  brand: { name: string; tagline: string; owner: string; site: string };
-  hero: { title: string; highlight: string; lead: string; cta: string };
-  steps: Step[];
+  brand: { name: string; tagline: string; owner:
