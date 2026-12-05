@@ -12,4 +12,4 @@ export interface Faq {
 
 export interface TechGroup {
   title: string;
-  ite
+  it
